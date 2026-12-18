@@ -1,3 +1,11 @@
+<div align="center">
+  <h1>Hi, I'm Adharsh 👋</h1>
+  <p>Computer Science Engineering Student | Developer | ML Enthusiast</p>
+</div>
+
+<div align="center">
+  <img src="avatar.jpeg" width="180" alt="Adharsh's profile photo"/>
+</div>
 # 👋 Hi, I'm Adharsh S
 
 ### Computer Science Engineering Student | Developer | ML Enthusiast
@@ -7,6 +15,7 @@ I'm a Computer Science Engineering student at **Nandha Engineering College**, bu
 🎓 **B.E. Computer Science & Engineering** — Nandha Engineering College  
 📊 **CGPA:** 9.2  
 📅 **Expected Graduation:** 2028  
+
 📍 Erode, Tamil Nadu
 
 ---

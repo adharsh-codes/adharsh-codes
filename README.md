@@ -1,108 +1,110 @@
+ 
 <div align="center">
-  <h1>Hi, I'm Adharsh 👋</h1>
-  <p>Computer Science Engineering Student | Developer | ML Enthusiast</p>
-</div>
 
-<div align="center">
-  <img src="avatar.jpeg" width="180" alt="Adharsh's profile photo"/>
-</div>
-# 👋 Hi, I'm Adharsh S
+<img src="avatar.jpeg" width="180" alt="Adharsh's profile photo" />
+
+# Hi, I'm Adharsh S 👋
 
 ### Computer Science Engineering Student | Developer | ML Enthusiast
 
-I'm a Computer Science Engineering student at **Nandha Engineering College**, building my skills through programming, web development, data analysis, machine learning, and real-world projects.
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-red?style=for-the-badge)](https://adharsh-codes.github.io/portfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/adharsh-codes)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/adharsh-s-a0ba1b329/)
 
-🎓 **B.E. Computer Science & Engineering** — Nandha Engineering College  
-📊 **CGPA:** 9.2  
-📅 **Expected Graduation:** 2028  
-
-📍 Erode, Tamil Nadu
+</div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-I enjoy learning by building. I'm currently exploring software development, data, machine learning, and problem solving through academic projects, internships, research work, and personal projects.
-
-My goal is to turn curiosity into useful technology — understanding problems clearly, building practical solutions, and continuously improving as an engineer.
-
----
+- 🎓 B.E. Computer Science and Engineering student at **Nandha Engineering College**.
+- 🌱 Interested in Artificial Intelligence, Machine Learning, and Full-Stack Development.
+- 💡 Enjoy building practical projects and exploring new technologies.
+- 🔬 Student Researcher at the Robotic Intelligence Center.
+- 🚀 Always learning, experimenting, and improving my skills.
 
 ## 🛠️ Tech Stack
 
-**Languages**
+**Programming Languages**
 
-`Java` `Python` `C` `JavaScript`
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 **Web Development**
 
-`HTML` `CSS` `JavaScript`
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Data & Machine Learning I have worked on**
+**Data Science & Machine Learning**
 
-`Pandas` `NumPy` `scikit-learn` `TF-IDF` `EDA`
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-**Databases & Tools I have worked on**
+**Database & Tools**
 
-`MySQL` `Supabase` `Git` `GitHub` `Google Colab`
-
-**Hardware**
-
-`Raspberry Pi` `Arduino`
-
----
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## 💼 Experience
 
 **Machine Learning Intern — CodSoft**
-
-- Built machine learning classification pipelines using Python.
-- Worked on movie genre prediction using TF-IDF and multiple classifiers.
-- Developed an SMS spam classification pipeline.
+- Built machine learning classification pipelines.
+- Developed movie genre prediction and SMS spam classification projects.
+- Worked with TF-IDF, Naive Bayes, SVM, and Logistic Regression.
 
 **Student Researcher — Robotic Intelligence Center, Nandha Engineering College**
-
 - Worked with sensors, Raspberry Pi, and Arduino.
-- Built and tested embedded/robotics prototypes.
-- Won the Innovation Day award with a cash prize.
+- Built and tested embedded systems and robotics prototypes.
+- Won an Innovation Day award for project innovation.
+
+## 🚀 Projects
+
+**1. AgriTech AI Platform**
+- AI-focused agricultural solution.
+
+**2. Anulakshmi Divine Store**
+- Business website developed as a team project.
+- Uses Supabase for backend data management.
+
+**3. Movie Genre Classification**
+- Machine learning model using TF-IDF and classification algorithms.
+
+**4. SMS Spam Detection**
+- Text classification pipeline for identifying spam messages.
+
+## 🏆 Achievements & Certifications
+
+- 🥇 Innovation Day Winner — Robotic Intelligence Center.
+- 🏆 Essay Writing Competition Winner.
+- 📚 NPTEL / SWAYAM courses.
+- 🔬 Student Researcher at RIC Lab.
+
+## 📊 GitHub Contributions
+
+<div align="center">
+
+<img src="profile/cards/contributions.svg" width="100%" alt="Animated GitHub contribution graph" />
+
+</div>
+
+## 🤝 Connect With Me
+
+- **Portfolio:** https://adharsh-codes.github.io/portfolio/
+- **GitHub:** https://github.com/adharsh-codes
+- **LinkedIn:** https://www.linkedin.com/in/adharsh-s-a0ba1b329/
+- **Email:** adharshpavan5@gmail.com
 
 ---
 
-## 🚀 Featured Projects
+<div align="center">
 
-### 🌱 AgriTech AI Platform
-Agriculture-focused AI/web project.
+### ✨ Learn • Build • Innovate • Repeat
 
-### 🏪 Anulakshmi Divine Store
-Business website developed as a team project with a Supabase/PostgreSQL data layer.
+*Thanks for visiting my profile!*
 
-### 🎬 Movie Genre Classification
-Machine learning project using TF-IDF and classification algorithms.
-
-### 📱 SMS Spam Detection
-NLP-based spam classification project.
-
----
-
-## 🏆 Achievements
-
-- 🥇 Innovation Day Winner — RIC Lab
-- 🥇 Essay Writing Competition Winner
-- 📜 NPTEL / SWAYAM online certification courses
-- 🤖 Student Researcher — RIC Lab
-
----
-
-## 🔗 Connect With Me
-
-🌐 **Portfolio:** https://adharsh-codes.github.io/portfolio/
-
-💻 **GitHub:** https://github.com/adharsh-codes
-
-🔗 **LinkedIn:** https://www.linkedin.com/in/adharsh-s-a0ba1b329/
-
-📧 **Email:** adharshpavan5@gmail.com
-
----
-
-> **Learning. Building. Improving.**
+</div>

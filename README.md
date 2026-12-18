@@ -77,14 +77,26 @@
 **4. SMS Spam Detection**
 - Text classification pipeline for identifying spam messages.
 
-## 🏆 Achievements & Certifications
+- 
+##🏆 Achievements & Hackathon Wins
 
-- 🥇 Innovation Day Winner — Robotic Intelligence Center.
-- 🏆 Essay Writing Competition Winner.
-- 📚 NPTEL / SWAYAM courses.
-- 🔬 Student Researcher at RIC Lab.
+- 🥈 **Tech Sangamam 2026 – 24 Hours Hackathon**
+  - 1st Runner-Up (2nd Place)
+  - SIMATS Engineering, Chennai
+  - Team: Infinite Loop
+  - 💰 Cash Prize: ₹15,000
 
-## 📊 GitHub Contributions
+- 🥈 **Wonders of AI 4.0 – 24 Hours Hackathon**
+  - 2nd Place
+  - Kalasalingam Academy of Research and Education (KARE)
+  - Team: Nandha Engineering College
+  - 💰 Cash Prize: ₹25,000
+
+- 🥇 **Innovation Day Winner** – Robotic Intelligence Center, Nandha Engineering College.
+- 🏆 **Essay Writing Competition Winner**.
+- 📜 **NPTEL / SWAYAM** – Online certification courses.
+
+### 💰 Total Hackathon Prize Money: ₹40,000
 
 <div align="center">
 
